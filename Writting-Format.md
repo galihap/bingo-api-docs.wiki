@@ -15,6 +15,7 @@ I propose the following standard :
 #### General Table Format
 - Add "." after sentence in description column.
 - All non mandatory field must state the default value in description column.
+- `Data Type` is in lowercase.
 
 #### Sample Code
 - All `cURL` request sample must includes needed headers
