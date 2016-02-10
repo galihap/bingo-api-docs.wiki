@@ -1,11 +1,16 @@
 I propose the following standard :
-- Table title using h4 (####).
-- Header
-Name | Format | Description
-- Query Parameter
-  Parameters | Data Type | Mandatory (Yes/No) | Description
-- Object
-  Field | Data Type | Mandatory (Yes/No) | Description
+#### Table title 
+- Use h4 (####).
+#### Header
+- `Name | Format | Description`
+#### Query Parameter Table
+- `Parameters | Data Type | Mandatory (Yes/No) | Description`
+#### Object Table
+- `Field | Data Type | Mandatory (Yes/No) | Description`
+
+#### General Table Format
 - Add "." after sentence in description column.
 - All non mandatory field must state the default value in description column.
-- All request sample must includes needed headers
+
+#### Sample Code
+- All `cURL` request sample must includes needed headers
