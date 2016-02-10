@@ -1,10 +1,14 @@
 I propose the following standard :
+
 #### Table title 
 - Use h4 (####).
+
 #### Header
 - `Name | Format | Description`
+
 #### Query Parameter Table
 - `Parameters | Data Type | Mandatory (Yes/No) | Description`
+
 #### Object Table
 - `Field | Data Type | Mandatory (Yes/No) | Description`
 
